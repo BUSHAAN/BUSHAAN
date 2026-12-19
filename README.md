@@ -1,15 +1,21 @@
   <img src="animation_top.gif">
   <h1 align="center">Hi 👋, I'm Bushaan Gunatilake</h1>
-  <h3 align="center">Hello! 👋 I'm a Software Engineer who loves building modern web applications and exploring how machine learning can bring ideas to life. I’m always improving, experimenting, and crafting better experiences on the web.
- 👨‍💻✨</h3>
+<h3>
+  Full-Stack Web Developer passionate about building scalable software systems,
+  solving complex engineering problems, and exploring the intersection of
+  software engineering and machine learning.
+</h3>
  
   <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/f1/e7/34/f1e734f9cade86fe737a9aa404ad5677.gif">
   
-- 🔭 Currently building my portfolio website
-- 🌱 Learning Next.js & .NET Web APIs
-- 💬 Ask me about: Web development, ML integrations, Computer Vision
-- ⚡ Fun fact: I debug more with console.log than I’d like to admit
-- 📫 How to reach me: **bushaangunatilake@gmail.com**
+- 🔭 Currently building multi-tenant ERP software for the travel industry.
+- 💻 Working primarily with TypeScript, React, Next.js, NestJS, Node.js & PostgreSQL.
+- ⚙️ Exploring system architecture, cloud infrastructure, Docker & CI/CD.
+- 🧠 Interested in Machine Learning, Computer Vision & AI-powered applications.
+- 🌱 Continuously learning and pursuing a Master's degree in Computing.
+- 💬 Ask me about full-stack development, backend engineering, system design & ML integrations.
+- ⚡ Fun fact: `console.log()` is still part of my debugging strategy.
+- 📫 Reach me at **bushaangunatilake@gmail.com**
 
   <br/>
 
@@ -43,7 +49,7 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bushaan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Bushaan&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+[![GitHub Trophies](https://gitshine.com/trophy?username=Bushaan&theme=radical&no-frame=false&no-bg=false&margin-w=4)](https://github.com/Bushaan)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
