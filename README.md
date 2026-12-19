@@ -1,12 +1,18 @@
-  <img src="animation_top.gif">
-  <h1 align="center">Hi 👋, I'm Bushaan Gunatilake</h1>
-<h3>
-  Full-Stack Web Developer passionate about building scalable software systems,
-  solving complex engineering problems, and exploring the intersection of
-  software engineering and machine learning.
+<img src="animation_top.gif"/>
+<h1 align="center">Hi 👋, I'm Bushaan Gunatilake</h1>
+<h3 align="center">
+  Full-Stack Web Developer building scalable software systems,
+  solving complex engineering problems, and exploring the intersection
+  of software engineering and machine learning.
 </h3>
- 
-  <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/f1/e7/34/f1e734f9cade86fe737a9aa404ad5677.gif">
+
+<p align="center">
+  <a href="https://bushaan.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-bushaan.dev-00ff66?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit bushaan.dev" />
+  </a>
+</p>
+
+  <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/f1/e7/34/f1e734f9cade86fe737a9aa404ad5677.gif"/>
   
 - 🔭 Currently building multi-tenant ERP software for the travel industry.
 - 💻 Working primarily with TypeScript, React, Next.js, NestJS, Node.js & PostgreSQL.
@@ -20,22 +26,13 @@
   <br/>
 
 <h1 align="left">Connect with me:</h1>
-<p align="left">
-  <a href="https://linkedin.com/in/bushaangunatilake" target="_blank" style="margin-right: 12px;">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-         height="30" alt="" style="vertical-align: middle;" />
-  </a>
 
-  <a href="https://fb.com/bushaangunatilake" target="_blank" style="margin-right: 12px;">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
-         height="30" alt="" style="vertical-align: middle;" />
-  </a>
+[![Website](https://img.shields.io/badge/Website-00C7B7?logo=googlechrome&logoColor=white)](https://bushaan.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/bushaangunatilake)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white)](https://facebook.com/bushaangunatilake)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/bushaan_gunatilake)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:bushaangunatilake@gmail.com)
 
-  <a href="https://instagram.com/bushaan_gunatilake" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-         height="30" alt="" style="vertical-align: middle;" />
-  </a>
-</p>
 
   
 # 💻 Tech Stack:
