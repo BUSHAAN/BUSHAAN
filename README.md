@@ -13,7 +13,7 @@
 - ⚙️ Exploring system architecture, cloud infrastructure, Docker & CI/CD.
 - 🧠 Interested in Machine Learning, Computer Vision & AI-powered applications.
 - 🌱 Continuously learning and pursuing a Master's degree in Computing.
-- 💬 Ask me about full-stack development, backend engineering, system design & ML integrations.
+- 💬 Ask me about full-stack development, backend engineering, system design & AI integrations.
 - ⚡ Fun fact: `console.log()` is still part of my debugging strategy.
 - 📫 Reach me at **bushaangunatilake@gmail.com**
 
