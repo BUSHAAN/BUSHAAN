@@ -74,9 +74,18 @@
   </div>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Bushaan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://nirzak-streak-stats.vercel.app/?user=Bushaan&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Bushaan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Bushaan&theme=dark&hide_border=true"
+    alt="GitHub Streak"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bushaan&theme=dark&hide_border=true&layout=compact"
+    height="200"
+    alt="Top Languages"
+  />
+</div>
 
 ## 🏆 GitHub Trophies
 [![GitHub Trophies](https://gitshine.com/trophy?username=Bushaan&theme=radical&no-frame=false&no-bg=false&margin-w=4)](https://github.com/Bushaan)
@@ -84,8 +93,5 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
   
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Bushaan&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
   </div>
 </div>
